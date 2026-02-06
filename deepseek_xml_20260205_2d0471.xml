@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/overlayButton"
+    android:layout_width="70dp"
+    android:layout_height="70dp"
+    android:background="@android:color/holo_green_light"
+    android:text="D:2.0s"
+    android:textColor="@android:color/black"
+    android:textSize="12sp"
+    android:elevation="10dp"
+    android:gravity="center"
+    android:padding="8dp"/>
